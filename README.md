@@ -1,16 +1,28 @@
-## Hi there 👋
+Hi 👋, I'm Mahmoud Ahmed
 
-<!--
-**Mahmoud664h/Mahmoud664h** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💼 Flutter Developer | Building scalable mobile apps
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧠 Skills:
+
+- Flutter & Dart
+- BLoC / Cubit / Provider
+- REST APIs
+- Firebase
+- Clean Architecture
+
+---
+
+📱 Projects:
+
+- 🛒 Store App
+- 📰 News App
+- ✅ ToDo App
+
+---
+
+📫 Contact Me:
+
+- Email: your-email@example.com
+- GitHub: https://github.com/Mahmoud664h
